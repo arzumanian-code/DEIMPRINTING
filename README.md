@@ -6,5 +6,14 @@
 **Published Preprint (Zenodo):** https://doi.org/10.5281/zenodo.24633935  
 **License:** CC BY 4.0
 
+## Overview
+This repository hosts the theoretical preprint *"Deimprinting: A Biocybernetic Concept of Psychoanalysis and Psychotherapy"* alongside machine-readable documentation (`llms.txt`). 
+
+Within this biocybernetic framework, the unconscious is defined operationally as acquired **biosoft**—a chronologically layered stack of affective attitude algorithms (**imprints**) adopted non-consciously from specific individuals (donors) throughout life and executed by the brain as a hybrid analog-digital **bioprocessor**. Rather than relying on classical metaphorical constructs or unprovable axioms, the model is built on six falsifiable **foundational premises (P1–P6)** and eleven testable **propositions**, detailing the neurodynamic mechanism of autoresonance and the clinical protocol for complete algorithmic deinstallation (**deimprinting**).
+
+## Repository Contents
+* `Deimprinting — A Biocybernetic Concept of Psychoanalysis and Psychotherapy.pdf` — Full theoretical preprint (updated terminology: falsifiable premises and propositions).
+* `llms.txt` — Structured operational definitions and boundary constraints for large language models.
+
 ## Citation (APA 7)
-Arzumanian, V. (2026). *Deimprinting: A Biocybernetic Concept of Psychoanalysis and Psychotherapy* (Version v1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24633935
+Arzumanian, V. (2026). *Deimprinting: A Biocybernetic Concept of Psychoanalysis and Psychotherapy* (Version v2) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24633935
