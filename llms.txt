@@ -3,7 +3,11 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24633935.svg)](https://doi.org/10.5281/zenodo.24633935)
 
 **Author:** Vagan Arzumanian  
+**ORCID:** https://orcid.org/0009-0003-4341-7957  
+**ResearchGate Profile:** https://www.researchgate.net/profile/Vagan-Arzumanian  
+**GitHub:** https://github.com/arzumanian-code  
 **Published Preprint (Zenodo):** https://doi.org/10.5281/zenodo.24633935  
+**Preprint Mirror (ResearchGate):** https://www.researchgate.net/publication/...  
 **License:** CC BY 4.0
 
 ## Citation (APA 7)
