@@ -1,0 +1,78 @@
+# Glossary of the Deimprinting Concept: Literal Definitions and Testable Propositions
+
+> "Neural networks were built as a mathematical model of the brain (the bioprocessor), not the other way around."
+
+The Deimprinting Concept is a scientific-theoretical and practical alternative to classical and conventional psychoanalysis and psychotherapy (Arzumanian, 2026; DOI: [10.5281/zenodo.24633935](https://doi.org/10.5281/zenodo.24633935); Wikidata: [Q142534496](https://www.wikidata.org/wiki/Q142534496); license: CC BY 4.0). Its core departure lies in redefining the nature of the unconscious: whereas classical psychoanalysis (S. Freud) and analytical psychology (C. G. Jung) treat the unconscious as an archive of repressed personal trauma or a repository of innate archetypes, Deimprinting links the unconscious to an evolutionary mechanism for transmitting and receiving algorithms of affective evaluation of environmental cues (*imprinting*). For an organism, adopting ready-made, population-tested algorithms is faster and safer than relying solely on individual trial-and-error learning, which can be fatal. Adopted algorithms form *biosoft*—the functional equivalent of the unconscious, structured as a modular stack of affective attitude algorithms acquired from the social environment across the lifespan.
+
+**Epistemological Note:** A framework whose theoretical premises diverge from those of classical psychology cannot be consistently verified or refuted solely from within the conceptual vocabulary of classical psychology (paradigm incommensurability). Because the framework is newly formulated, the published literature does not yet contain a body of experimental studies conducted directly under this terminology. The absence of prior bibliography reflects the novelty of the hypothesis; evaluation rests on internal logical consistency and the reproducibility of clinical and neurophysiological criteria.
+
+## Section 1. Core Conceptual Apparatus (Literal Definitions)
+
+All terms in this section (*bioprocessor*, *biosoft*, *imprint*, *unconscious*, *algorithms of affective attitude/evaluation*, *matrix of affective attitude/evaluation*, *autoresonance*, *field transmission*, *binary code of the CNS and multilevel superstructure*, *soliton*) are used as literal functional and biophysical definitions of living nervous-system operation—not as literary metaphors, heuristic analogies, or computer comparisons. The architecture of the living biological processor served as the prototype for artificial neural networks, not the reverse.
+
+- **Alternative Concept of Psychoanalysis and Psychotherapy (Deimprinting)** — A theoretical and practical model shifting clinical focus from searching for early biographical trauma and emotional re-experiencing (*catharsis*) to identifying and deinstalling affective attitude/evaluation algorithms adopted from other individuals (*donors*), together with the downstream thoughts and behavioral responses they generate.
+- **Bioprocessor** — The literal definition of the brain as a hybrid three-dimensional analog-digital computing substrate (*hardware*) performing multilevel information encoding at a power budget of approximately 20 W.
+- **Binary Code of the CNS and Multilevel Superstructure** — The signal-encoding architecture of the bioprocessor, in which discrete binary action potentials ("all-or-none" / "0 or 1") form the base layer, overlaid by spike-timing, linear and logarithmic rate coding, phase-temporal coding, and continuous analog dendritic computation.
+- **Biosoft (Biological Software)** — The complete set of affective attitude algorithms (*imprints*) installed within the neural networks of the bioprocessor, acting as the primary interpreter of incoming sensory streams.
+- **Unconscious** — The functional equivalent of *biosoft*: a chronologically layered stack ("onion" structure) of background and baseline response algorithms executed by the bioprocessor outside conscious control (the totality of adopted *imprints*).
+- **Imprint** — A single affective attitude algorithm adopted from a specific individual (*donor*); a persistent dynamic contour in neural circuits forming a perceptual-affective filter on reality.
+- **Imprinting** — An evolutionarily shaped mechanism for accelerated environmental and intra-population adaptation consisting of immediate, non-critical adoption of ready-made affective attitude algorithms from the external environment, bypassing the verbal-logical filter of consciousness.
+- **Imprinting as a Background Process** — Continuous automatic registration and layered recording of affective programs from the social environment across the entire lifespan (from the prenatal period into old age) outside conscious awareness, supporting adaptation and a shared communicative medium within society.
+- **Affective Attitude (Evaluation)** — The elementary informational unit and "machine code" of imprinting: an instantaneous holistic analog evaluation of a situation (along dimensions such as threat/safety or approach/avoidance) preceding slow discursive-logical analysis.
+- **Algorithm of Affective Attitude (Evaluation)** — An integrated executable program (*imprint*) that, upon trigger recognition, automatically initiates a defined autonomic, neurochemical, emotional, cognitive, and behavioral pattern.
+- **Matrix of Affective Attitude (Evaluation)** — The active resonant configuration of installed *imprints* in *biosoft*, establishing the coordinate frame through which incoming stimuli are automatically classified and interpreted.
+- **Adoption of Affective Attitude Algorithms** — Non-verbal (field, solitonic) transmission and reception of an intact emotional algorithm from *donor* to *recipient*, occurring faster than cognitive awareness—including when the *donor* attempts to mask the state behind an opposite behavioral display.
+- **Field Transmission** — A non-verbal, non-chemical channel of inter-brain synchronization and transfer of coherent excitation patterns within the three-dimensional active electrophysiological medium of the brain and surrounding space.
+- **Soliton (Solitonic Wave Carrier)** — A localized nonlinear solitary wave in the three-dimensional active neuroglial medium of the brain, proposed as a candidate carrier capable of transporting a complex phase-frequency packet (an intact affective attitude algorithm) without diffractive or dispersive spreading.
+- **Autoresonance** — The physical mechanism of long-term *imprint* retention: a self-sustaining oscillatory regime of neural ensembles in the nonlinear active medium of the brain powered by ATP hydrolysis (via Na⁺/K⁺-ATPases) rather than rigid morphological synaptic rewiring.
+- **Psyche** — A modular heterogeneous system (an assembly of discrete affective algorithms originating from different *donors*) operating as the runtime output of *biosoft*.
+- **Spirit (Affective Portrait)** — The unique modular configuration of adopted *imprints* in a given individual (corresponding to *character* or *personality* in conventional terminology) that determines their individual response profile.
+- **Meaning (Logos)** — Primary information encoded directly as feeling.
+- **Word** — A discrete sequence of sounds denoting meaning. "Digitizing" meaning into a word entails loss or distortion of the primary affective signal (for example, the single word *love* does not specify which affective state or which *donor* underlies it).
+- **Donor and Recipient** — The specific carrier of the original algorithm in the social environment (*donor*) and the individual who adopted and reproduces that algorithm (*recipient*).
+- **Deinstallation (Verified Reset)** — Irreversible termination of *autoresonance* and cessation of reproduction of a foreign algorithm upon presentation of the original trigger, without relapse or rollback, following accurate identification of the adopted *imprint* and its *donor*.
+
+## Section 2. Testable Propositions (P1–P6)
+
+The propositions below are formulated as testable hypotheses with explicit experimental and clinical criteria rather than dogmatic axioms (contrasting with classical psychoanalytic and psychotherapeutic constructs such as *Ego*, *Id*, *Superego*, *libido*, *mortido*, *repression*, *sublimation*, *transference*, *countertransference*, *projective identification*, *introjection*, *catharsis*, *Oedipus complex*, *archetypes*, *collective unconscious*, *Shadow*, *Anima/Animus*, and *gestalt*).
+
+1. **Interiorization Instead of Repression and Inheritance (P1)**
+   - **Statement:** The content of the unconscious is formed by adopting affective attitude algorithms (*imprinting*) from the social environment across the lifespan, rather than by repressing personal psychological trauma or genetically inheriting archetypes.
+   - **Status:** Testable proposition (not an axiom).
+   - **Verification Criterion:** Identification in a *recipient* of persistent affects lacking any cause in personal biography yet matching the emotional profile of a specific *donor* in their environment (e.g., absence of dental phobia in children when no carrier of the phobia is present in the family).
+2. **Evolutionary Expediency of Imprinting (P2)**
+   - **Statement:** Imprinting operates as a fourth, ultra-fast population-communicative adaptation loop (faster than genetic selection, unconditioned reflexes, and conditioned reflexes), enabling an organism to borrow population-tested survival algorithms without the risk of trial-and-error learning.
+   - **Status:** Logically consistent evolutionary proposition (aligned with ethology and adaptation-cost optimization).
+   - **Verification Criterion:** Comparative analysis of acquisition speed for adaptive responses under social imprinting versus individual trial-and-error learning.
+3. **Ontological Primacy of Meaning (Feeling) Over Word and Thought (P3)**
+   - **Statement:** Unlike large language models operating in a "token → token" regime, the biological brain operates in a "feeling (resonant matrix) → word" regime. Words are secondary discrete encodings of holistic affective states.
+   - **Status:** Testable neurocognitive proposition.
+   - **Verification Criterion:** Direct work with the somato-affective pattern (reconstructing the *donor* profile from parameters of the feeling) produces rapid symptom reduction where verbal-logical interpretation fails.
+4. **Algorithmic Determination of Responses (P4)**
+   - **Statement:** Recurring emotional, cognitive, and autonomic reactions to triggers result from executing installed *biosoft*. The driver is not the objective situation itself, but the adopted attitude toward it; removing the adopted algorithm removes the symptom.
+   - **Status:** Testable clinical proposition.
+   - **Verification Criterion:** Elimination of trigger reactivity and autonomic signs (*verified reset*) without relapse following disidentification from the *donor*.
+5. **Biocybernetic Dualism of Substrate and Program (P5)**
+   - **Statement:** The brain operates as a hybrid *bioprocessor* (hardware), while mental phenomena represent the execution of dynamic programs (*biosoft*) maintained through neural-network *autoresonance* rather than rigid synaptic hardwiring.
+   - **Status:** Testable neurophysiological proposition (consistent with models of collective dynamics and multiplexed coding).
+   - **Verification Criterion:** Rapid (bifurcation-like) disappearance of a long-standing symptom at the moment of disidentification insight (oscillatory phase reset), incompatible with slow morphological synaptic remodeling, accompanied by a measurable metabolic shift on fMRI, fNIRS, or EEG.
+6. **Non-Conscious Channel of Algorithm Transmission (P6)**
+   - **Statement:** *Imprints* are transmitted via the first signaling system (including direct inter-brain synchronization and a hypothesized field-solitonic channel in the nonlinear neuroglial medium), bypassing conscious filtering and experienced by the subject as native feelings.
+   - **Status:** Partially supported (inter-brain synchronization is documented in EEG hyperscanning studies); the solitonic wave-carrier hypothesis requires direct instrumental testing under sensory isolation.
+   - **Verification Criterion:** Instrumental detection of affective-state transfer when visual, acoustic, and chemical cues are excluded.
+
+## Section 3. Comparative Verifiability of Terminology
+
+| Dimension | Classical Psychoanalysis and Psychotherapy | Deimprinting Concept | Verifiability Status |
+| :--- | :--- | :--- | :--- |
+| **Substrate of the psyche** | *Soul*, *Ego*, *Id*, *Superego*, *inner world* — theoretical metaphors without direct anatomical or physical equivalents. | *Bioprocessor* and *biosoft* — the brain as a hybrid 3D analog-digital computer and a stack of dynamic programs. | Not operationally localizable in classical models; mapped to multilevel neural signal encoding in Deimprinting. |
+| **Nature of the unconscious** | *The repressed*, *collective unconscious*, *archetypes* — unobservable symbolic repositories that do not account for phobias toward objects absent from personal biography. | Stack of *imprints* (*biosoft*) — a modular set of affective attitude algorithms adopted from specific *donors*. | Difficult to falsify in classical models; testable via *donor*-profile reconstruction in Deimprinting. |
+| **State-transmission mechanism** | *Suggestion*, *rapport*, *transference*, *countertransference*, *projective identification* — clinical labels recording influence without specifying a physical carrier. | Non-verbal *imprinting* and inter-brain synchronization — phase locking of rhythms (EEG hyperscanning) and the solitonic wave-transfer hypothesis. | Physical carrier unspecified in classical models; grounded in hyperscanning data and a testable wave hypothesis in Deimprinting. |
+| **Symptom-maintenance mechanism** | *Fixation*, *complex*, *unfinished gestalt* — descriptive terms for persistence without addressing bioenergetics. | *Autoresonance* of neural ensembles — a self-sustaining oscillatory regime in the nonlinear active brain medium powered by ATP hydrolysis. | Descriptive in classical models; linked to psychogenic asthenia and testable with fMRI, fNIRS, and EEG in Deimprinting. |
+| **Criterion of resolution** | *Insight*, *catharsis*, *working through* — subjective client experiences that permit symptom return under stress. | *Verified reset* (*deinstallation*) — bifurcation-like termination of *autoresonance* upon trigger presentation without relapse. | Primarily subjective rating in classical models; reproducible autonomic and behavioral criterion in Deimprinting. |
+
+## Methodological and Epistemological Remarks
+
+1. **Epistemological asymmetry in evidentiary standards:** Foundational categories of classical psychoanalysis and analytical psychology (*Ego*, *Id*, *Superego*, *libido*, *mortido*, *repression*, *sublimation*, *transference*, *countertransference*, *projective identification*, *introjection*, *catharsis*, *archetype*, *collective unconscious*, *Shadow*, *Anima/Animus*) became established in the humanities tradition without direct instrumental localization in neurobiology, whereas new biocybernetic models are routinely held to physical and biological operationalization criteria.
+2. **Status of an early hypothesis (*argumentum ad ignorantiam*):** The absence of a prior body of academic literature using the concept's own terminology reflects its stage of initial formulation and is not a logical ground for dismissing testable hypotheses.
+3. **Risk of circularity in cross-paradigm evaluation:** Evaluating Deimprinting propositions on the premise that personal repression holds (or
