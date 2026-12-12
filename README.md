@@ -20,3 +20,14 @@ Within this biocybernetic framework, the unconscious is defined operationally as
 
 ## Citation (APA 7)
 Arzumanian, V. (2026). *Deimprinting: A Biocybernetic Concept of Psychoanalysis and Psychotherapy* (Version v2) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24633935
+## Persistent Identifiers & Knowledge Graph
+
+- **Author:** Vagan Arzumanian (MD, Anesthesiologist-Intensivist)
+- **Author Wikidata ID:** [Q142534239](https://www.wikidata.org/wiki/Q142534239)
+- **ORCID:** [0009-0003-4341-7957](https://orcid.org/0009-0003-4341-7957)
+- **Work:** *Deimprinting: A Biocybernetic Concept of Psychoanalysis and Psychotherapy* (2026)
+- **Work Wikidata ID:** [Q142534496](https://www.wikidata.org/wiki/Q142534496)
+- **DOI (Zenodo):** [10.5281/zenodo.24633935](https://doi.org/10.5281/zenodo.24633935)
+- **Zenodo Record:** https://zenodo.org/records/24633935
+- **ResearchGate Publication:** https://www.researchgate.net/publication/418987298_Deimprinting_-_A_Biocybernetic_Concept_of_Psychoanalysis_and_Psychotherapy
+- **License:** CC BY 4.0
