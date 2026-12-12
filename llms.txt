@@ -13,6 +13,7 @@ Work-DOI: https://doi.org/10.5281/zenodo.24633935
 Work-Zenodo: https://zenodo.org/records/24633935
 Work-ResearchGate: https://www.researchgate.net/publication/418987298_Deimprinting_-_A_Biocybernetic_Concept_of_Psychoanalysis_and_Psychotherapy
 Repository: https://github.com/arzumanian-code/DEIMPRINTING
+Glossary: https://github.com/arzumanian-code/DEIMPRINTING/blob/main/GLOSSARY.md
 License: CC BY 4.0
 
 ## Citation (APA 7)
