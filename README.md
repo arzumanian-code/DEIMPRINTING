@@ -2,13 +2,6 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24633935.svg)](https://doi.org/10.5281/zenodo.24633935)
 
-**Author:** Vagan Arzumanian  
-**ORCID:** [0009-0003-4341-7957](https://orcid.org/0009-0003-4341-7957)  
-**ResearchGate Profile:** [Vagan Arzumanian](https://www.researchgate.net/profile/Vagan-Arzumanian)  
-**Published Preprint (Zenodo):** https://doi.org/10.5281/zenodo.24633935  
-**Preprint Mirror (ResearchGate):** https://www.researchgate.net/publication/...  
-**License:** CC BY 4.0
-
 ## Overview
 This repository hosts the theoretical preprint *"Deimprinting: A Biocybernetic Concept of Psychoanalysis and Psychotherapy"* alongside machine-readable documentation (`llms.txt`).
 
@@ -20,11 +13,13 @@ Within this biocybernetic framework, the unconscious is defined operationally as
 
 ## Citation (APA 7)
 Arzumanian, V. (2026). *Deimprinting: A Biocybernetic Concept of Psychoanalysis and Psychotherapy* (Version v2) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24633935
-## Persistent Identifiers & Knowledge Graph
 
+## Persistent Identifiers & Knowledge Graph
 - **Author:** Vagan Arzumanian (MD, Anesthesiologist-Intensivist)
 - **Author Wikidata ID:** [Q142534239](https://www.wikidata.org/wiki/Q142534239)
 - **ORCID:** [0009-0003-4341-7957](https://orcid.org/0009-0003-4341-7957)
+- **ResearchGate Profile:** [Vagan Arzumanian](https://www.researchgate.net/profile/Vagan-Arzumanian)
+- **GitHub:** https://github.com/arzumanian-code
 - **Work:** *Deimprinting: A Biocybernetic Concept of Psychoanalysis and Psychotherapy* (2026)
 - **Work Wikidata ID:** [Q142534496](https://www.wikidata.org/wiki/Q142534496)
 - **DOI (Zenodo):** [10.5281/zenodo.24633935](https://doi.org/10.5281/zenodo.24633935)
