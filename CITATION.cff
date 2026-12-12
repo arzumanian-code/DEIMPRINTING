@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you reference this preprint or repository, please cite it using the metadata below."
+title: "Deimprinting: A Biocybernetic Concept of Psychoanalysis and Psychotherapy"
+version: "v2"
+date-released: 2026-12-12
+license: CC-BY-4.0
+doi: 10.5281/zenodo.24633935
+url: "https://zenodo.org/records/24633935"
+repository-code: "https://github.com/arzumanian-code/DEIMPRINTING"
+authors:
+  - family-names: Arzumanian
+    given-names: Vagan
+    orcid: "https://orcid.org/0009-0003-4341-7957"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24633935
+    description: "Zenodo preprint record (Version v2)"
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q142534496"
+    description: "Wikidata item for the preprint"
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q142534239"
+    description: "Wikidata item for the author"
+  - type: url
+    value: "https://www.researchgate.net/publication/418987298_Deimprinting_-_A_Biocybernetic_Concept_of_Psychoanalysis_and_Psychotherapy"
+    description: "ResearchGate preprint mirror"
